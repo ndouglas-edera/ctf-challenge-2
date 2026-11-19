@@ -4908,8 +4908,7 @@ function renderTerminal(): string {
                   You are auditing a node that runs a mix of zone-backed
                   and default-runtime workloads.
                   <br />
-                  Ten flags mapped to the OWASP Kubernetes Top 10. Each one is a value you read out of a real
-                  command. Capture them in order.
+                  Ten flags mapped to the OWASP Kubernetes Top 10. You must capture them in order.
                 </div>
 
                 <div class="terminal-rule"></div>
